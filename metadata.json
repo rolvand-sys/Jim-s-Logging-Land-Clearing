@@ -1,0 +1,10 @@
+{
+  "name": "Cuttin' It Close Landscape & Land Services, LLC",
+  "description": "Cuttin' It Close Landscape & Land Services, LLC | Forestry Mulching, Land Clearing, Drainage & Grading — Bainbridge, GA 39819\n607 Faceville Hwy, Bainbridge, GA 39819 · (229) 766-9091\nForestry Mulching • Land Clearing • Drainage & Grading • Sod & Landscape Supply",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
